@@ -82,7 +82,8 @@ export default function CheckoutForm({ locale, d }) {
       <aside className="card" style={{ padding: 18, height: 'fit-content' }}>
         <h3 style={{ fontSize: 16, marginBottom: 10 }}>{d.checkout.payTitle}</h3>
         <p style={{ color: 'var(--ink-2)', fontSize: 14 }}>{d.checkout.payBody}</p>
-        <p style={{ margin: '14px 0', fontSize: 22, fontWeight: 700, letterSpacing: '.02em' }} dir="ltr">01203151804</p>
+        <p style={{ margin: '14px 0 2px', fontSize: 11, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--muted)' }}>{locale === 'ar' ? 'للتواصل' : 'Contact'}</p>
+        <p style={{ margin: '0 0 12px', fontSize: 20, fontWeight: 600, letterSpacing: '.02em' }} dir="ltr">01203151804</p>
         <div style={{ borderTop: '1px solid var(--line)', paddingTop: 12 }}>
           {items.map((i) => (
             <div key={i.slug} style={{ display: 'flex', justifyContent: 'space-between', fontSize: 13.5, color: 'var(--ink-2)' }}>
