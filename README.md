@@ -29,4 +29,6 @@ npm install
 npm run dev
 ```
 
+Orders and product edits are written with a token scoped to this repository only.
+
 Built by احمد عصام محمد توفيق حسن · 01203151804
