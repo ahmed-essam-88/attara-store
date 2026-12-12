@@ -2,7 +2,7 @@
 
 A complete oud, attar and bakhoor storefront: bilingual catalogue with search and categories, item pages, cart, a manual-transfer checkout that writes the order into the repository, and an admin area for items and orders.
 
-- Live: https://attara-store.vercel.app
+- Live: https://attara-store.vercel.app (project attara-store)
 - Stack: Next.js (App Router), no database, no paid services. Orders and products live in `data/*.json`, written back through the GitHub API when `GH_TOKEN_STORE` is set, otherwise to the local files.
 - Languages: English and Arabic with RTL (`/en`, `/ar`).
 - Payments: manual transfer only (Vodafone Cash / InstaPay on 01203151804). Nothing is charged automatically; every order is confirmed by hand.
