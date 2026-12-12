@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "QH-54G7M82",
+    "createdAt": "2026-12-12T08:15:56.434Z",
+    "items": [
+      {
+        "slug": "oud-mubakhar",
+        "name": "Oud Mubakhar 3ml",
+        "nameAr": "دهن عود مبخّر ٣ مل",
+        "price": 1450,
+        "qty": 1
+      },
+      {
+        "slug": "bakhoor-maamoul",
+        "name": "Maamoul Bakhoor 40g",
+        "nameAr": "بخور معمول ٤٠ جم",
+        "price": 190,
+        "qty": 2
+      }
+    ],
+    "qty": 3,
+    "total": 1830,
+    "method": "manual-transfer",
+    "status": "pending"
+  }
+]
