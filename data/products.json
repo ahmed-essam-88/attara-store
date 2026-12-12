@@ -1,0 +1,189 @@
+[
+  {
+    "id": "oud-mubakhar",
+    "slug": "oud-mubakhar",
+    "en": {
+      "name": "Oud Mubakhar 3ml",
+      "desc": "Aged Cambodi-style oud oil, smoke and honey on the opening, settles into warm wood. One drop lasts a day."
+    },
+    "ar": {
+      "name": "دهن عود مبخّر ٣ مل",
+      "desc": "دهن عود معتّق، بيفتح بدخان وعسل ويستقر على خشب دافي. نقطة واحدة تكفي اليوم كله."
+    },
+    "price": 1450,
+    "category": "oud",
+    "stock": 6,
+    "image": "/products/oud-mubakhar.svg",
+    "featured": true
+  },
+  {
+    "id": "oud-hindi",
+    "slug": "oud-hindi",
+    "en": {
+      "name": "Hindi Oud 3ml",
+      "desc": "The deep, leathery one. Barn and spice at first, then resin and old wood for hours."
+    },
+    "ar": {
+      "name": "دهن عود هندي ٣ مل",
+      "desc": "العود الغامق الجلدي. يفتح بريحة الجلد والتوابل وبعدها راتنج وخشب قديم لساعات."
+    },
+    "price": 2100,
+    "category": "oud",
+    "stock": 4,
+    "image": "/products/oud-hindi.svg",
+    "featured": true
+  },
+  {
+    "id": "oud-cambodi",
+    "slug": "oud-cambodi",
+    "en": {
+      "name": "Cambodi Oud 6ml",
+      "desc": "Sweet, fruity oud with a clean finish. Bottled in a 6ml roll-on for people who already know what they want."
+    },
+    "ar": {
+      "name": "دهن عود كمبودي ٦ مل",
+      "desc": "عود حلو بلمسة فاكهية ونهاية نضيفة. في زجاجة ٦ مل بالكبسة للي عارف هو عايز إيه."
+    },
+    "price": 3200,
+    "category": "oud",
+    "stock": 2,
+    "image": "/products/oud-cambodi.svg",
+    "featured": false
+  },
+  {
+    "id": "attar-rose",
+    "slug": "attar-rose",
+    "en": {
+      "name": "Taifi Rose Attar 12ml",
+      "desc": "Rose from Taif, distilled thin and bright. Wears close to the skin, best in the morning."
+    },
+    "ar": {
+      "name": "عطر ورد طائفي ١٢ مل",
+      "desc": "ورد من الطائف مقطّر خفيف ومضيء. بيمسك في الجلد، أحسن وقت له الصبح."
+    },
+    "price": 620,
+    "category": "attar",
+    "stock": 14,
+    "image": "/products/attar-rose.svg",
+    "featured": true
+  },
+  {
+    "id": "attar-musk",
+    "slug": "attar-musk",
+    "en": {
+      "name": "White Musk Attar 12ml",
+      "desc": "Clean, soft, powdery. The one to wear when you do not want to be noticed for perfume."
+    },
+    "ar": {
+      "name": "مسك أبيض ١٢ مل",
+      "desc": "نضيف وهادي وبودرة. اللي تلبسه لما مش عايز حد يشم عطر."
+    },
+    "price": 280,
+    "category": "attar",
+    "stock": 22,
+    "image": "/products/attar-musk.svg",
+    "featured": false
+  },
+  {
+    "id": "attar-amber",
+    "slug": "attar-amber",
+    "en": {
+      "name": "Amber Attar 12ml",
+      "desc": "Resin, vanilla and a little smoke. Warmer than the musk, and it holds much longer."
+    },
+    "ar": {
+      "name": "عطر عنبر ١٢ مل",
+      "desc": "راتنج وفانيليا وشوية دخان. أدفأ من المسك وثباته أطول بكتير."
+    },
+    "price": 340,
+    "category": "attar",
+    "stock": 18,
+    "image": "/products/attar-amber.svg",
+    "featured": false
+  },
+  {
+    "id": "attar-jasmine",
+    "slug": "attar-jasmine",
+    "en": {
+      "name": "Jasmine Attar 12ml",
+      "desc": "Egyptian jasmine at night: sweet, green, a little wild. Strong on the first ten minutes."
+    },
+    "ar": {
+      "name": "عطر ياسمين ١٢ مل",
+      "desc": "ياسمين مصري بالليل: حلو وأخضر وشوية متوحش. قوي في أول عشر دقايق."
+    },
+    "price": 300,
+    "category": "attar",
+    "stock": 16,
+    "image": "/products/attar-jasmine.svg",
+    "featured": false
+  },
+  {
+    "id": "bakhoor-maamoul",
+    "slug": "bakhoor-maamoul",
+    "en": {
+      "name": "Maamoul Bakhoor 40g",
+      "desc": "Hand-pressed bakhoor with oud, rose and sugar. Six to eight pieces per session."
+    },
+    "ar": {
+      "name": "بخور معمول ٤٠ جم",
+      "desc": "بخور معمول بالإيد بعود وورد وسكر. من ٦ لـ٨ قطع في الجلسة."
+    },
+    "price": 190,
+    "category": "incense",
+    "stock": 30,
+    "image": "/products/bakhoor-maamoul.svg",
+    "featured": true
+  },
+  {
+    "id": "bakhoor-oud-amber",
+    "slug": "bakhoor-oud-amber",
+    "en": {
+      "name": "Oud & Amber Bakhoor 60g",
+      "desc": "A heavier mix for the house. Smoulders slowly and keeps the room scented the next morning."
+    },
+    "ar": {
+      "name": "بخور عود وعنبر ٦٠ جم",
+      "desc": "خلطة أتقل للبيت. بيتحرق ببطء والريحة بتفضل في الأوضة تاني يوم الصبح."
+    },
+    "price": 260,
+    "category": "incense",
+    "stock": 20,
+    "image": "/products/bakhoor-oud-amber.svg",
+    "featured": false
+  },
+  {
+    "id": "attar-trio",
+    "slug": "attar-trio",
+    "en": {
+      "name": "Attar Trio Gift Box",
+      "desc": "Rose, amber and musk in one box with a card. Cheaper than the three bought separately."
+    },
+    "ar": {
+      "name": "علبة هدايا ثلاث عطور",
+      "desc": "ورد وعنبر ومسك في علبة واحدة مع كارت. أرخص من التلاتة لوحدهم."
+    },
+    "price": 890,
+    "category": "gifts",
+    "stock": 9,
+    "image": "/products/attar-trio.svg",
+    "featured": false
+  },
+  {
+    "id": "mabkhara-brass",
+    "slug": "mabkhara-brass",
+    "en": {
+      "name": "Brass Mabkhara",
+      "desc": "Hand-hammered brass burner, 14cm. Works with bakhoor and with oud chips."
+    },
+    "ar": {
+      "name": "مبخرة نحاس",
+      "desc": "مبخرة نحاس مطروقة بالإيد، ١٤ سم. تنفع للبخور ولقطع العود."
+    },
+    "price": 450,
+    "category": "gifts",
+    "stock": 7,
+    "image": "/products/mabkhara-brass.svg",
+    "featured": false
+  }
+]
