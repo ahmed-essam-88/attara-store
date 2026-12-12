@@ -26,7 +26,8 @@ export default async function OrderPage({ params }) {
         </div>
         <div className="total"><span>{d.cart.total}</span><span>{money(order.total, locale)}</span></div>
         <p className="notice">{d.checkout.payBody}</p>
-        <p style={{ marginTop: 14, fontWeight: 700 }} dir="ltr">01203151804</p>
+        <p style={{ marginTop: 14, fontSize: 11, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--muted)' }}>{locale === 'ar' ? 'للتواصل' : 'Contact'}</p>
+        <p style={{ fontWeight: 700 }} dir="ltr">01203151804</p>
       </div>
       <p style={{ marginTop: 18 }} className="muted">{d.order.contact}</p>
       <Link className="btn" href={`/${locale}/shop`} style={{ marginTop: 18 }}>{d.cart.continue}</Link>
